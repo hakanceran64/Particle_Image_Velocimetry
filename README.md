@@ -60,3 +60,22 @@ Bu repo henüz tamamlanmamıştır ve şuan güncelleme aşamasındadır.
 ## Made with ❤️ Python
 
 ---
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 9 | **561** | 60 | 110 | 731 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.ipynb` | 269 | 0 | 0 | 1 | %47 |
+| `.py` | 190 | 46 | 63 | 4 | %33 |
+| `.md` | 45 | 0 | 32 | 2 | %8 |
+| `.gitignore` | 40 | 14 | 11 | 1 | %7 |
+| `(uzantısız)` | 17 | 0 | 4 | 1 | %3 |
+<!-- ceran-loc:end -->
